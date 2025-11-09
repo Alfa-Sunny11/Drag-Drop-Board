@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drag & Drop Board</title>
+    <link rel="icon" type="image/x-icon" href="icon.png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Project Board</h1>
+    </header>
+
+    <div class="board">
+        <div class="column">
+            <h3>To Do 📝</h3>
+            <div class="column-content" id="todo">
+                <div class="card" draggable="true">Research competitors</div>
+                <div class="card" draggable="true">Draft initial mockups</div>
+                <div class="card" draggable="true">Set up project repository</div>
+            </div>
+        </div>
+
+        <div class="column">
+            <h3>In Progress 🚧</h3>
+            <div class="column-content" id="in-progress">
+                <div class="card" draggable="true">Design homepage UI</div>
+            </div>
+        </div>
+
+        <div class="column">
+            <h3>Done ✅</h3>
+            <div class="column-content" id="done">
+                <div class="card" draggable="true">Client meeting</div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
